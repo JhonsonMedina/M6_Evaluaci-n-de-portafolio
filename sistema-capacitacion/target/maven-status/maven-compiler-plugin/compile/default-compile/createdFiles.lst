@@ -1,0 +1,11 @@
+com\empresa\capacitacion\config\SecurityConfig.class
+com\empresa\capacitacion\repository\InscripcionRepository.class
+com\empresa\capacitacion\repository\UsuarioRepository.class
+com\empresa\capacitacion\controller\WebController.class
+com\empresa\capacitacion\entity\Inscripcion.class
+com\empresa\capacitacion\entity\Usuario.class
+com\empresa\capacitacion\entity\Curso.class
+com\empresa\capacitacion\SistemaCapacitacionApplication.class
+com\empresa\capacitacion\repository\CursoRepository.class
+com\empresa\capacitacion\config\DataInitializer.class
+com\empresa\capacitacion\controller\ApiController.class

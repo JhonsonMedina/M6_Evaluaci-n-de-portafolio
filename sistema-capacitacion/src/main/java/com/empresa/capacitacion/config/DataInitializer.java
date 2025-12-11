@@ -21,12 +21,14 @@ public class DataInitializer implements CommandLineRunner {
         
         // Crear Empleado
         usuarioRepo.save(new Usuario("juan", encoder.encode("1234"), "EMPLEADO"));
-
+        usuarioRepo.save(new Usuario("jose", encoder.encode("1234"), "EMPLEADO"));
+        usuarioRepo.save(new Usuario("jhonson", encoder.encode("1234"), "EMPLEADO"));
         // Crear Cursos
         cursoRepo.save(new Curso("Java Spring Boot", "Desarrollo Backend", "Prof. Silva", 20));
         cursoRepo.save(new Curso("Seguridad Informática", "Conceptos básicos", "Prof. González", 15));
         cursoRepo.save(new Curso("Gestión Ágil", "Scrum y Kanban", "Prof. Tapia", 30));
-        
+        cursoRepo.save(new Curso("soporte", "Scrum y Kanban", "Prof. Medina", 30));
+        cursoRepo.save(new Curso("Matematicas", "Scrum", "Prof. Susana", 30));
         System.out.println("--- DATOS INICIALIZADOS ---");
         System.out.println("Admin: admin / 1234");
         System.out.println("Empleado: juan / 1234");
